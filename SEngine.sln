@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SEngine", "SEngine\SEngine.vcxproj", "{70149421-274A-4787-B402-C853205D709F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{70149421-274A-4787-B402-C853205D709F}.Debug|Win32.ActiveCfg = Debug|Win32
+		{70149421-274A-4787-B402-C853205D709F}.Debug|Win32.Build.0 = Debug|Win32
+		{70149421-274A-4787-B402-C853205D709F}.Release|Win32.ActiveCfg = Release|Win32
+		{70149421-274A-4787-B402-C853205D709F}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0827C8DF-B36F-4AA6-A3DB-D734B8EE5DAA}
+	EndGlobalSection
+EndGlobal
